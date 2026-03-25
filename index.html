@@ -1,0 +1,48 @@
+<!-- Ronald Catúnn 19789 -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Pokémon - Ejercicio 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1> Buscador de Pokémon</h1>
+        <p>Ingresa el nombre o ID de un Pokémon</p>
+
+        <div class="buscador">
+            <input type="text" id="inputPokemon" placeholder="ej: pikachu o 25" />
+            <button id="btnBuscar">Buscar</button>
+        </div>
+
+        <!-- Estado de carga -->
+        <div id="cargando" class="cargando oculto">
+            <p> Cargando...</p>
+        </div>
+
+        <!-- Mensaje de error -->
+        <div id="error" class="error oculto">
+            <p> No se encontró el Pokémon. Intenta con otro nombre o ID.</p>
+        </div>
+
+        <!-- Tarjeta del Pokémon -->
+        <div id="tarjeta" class="tarjeta oculto">
+            <img id="pokemonImagen" src="" alt="imagen pokemon" />
+            <h2 id="pokemonNombre"></h2>
+
+            <div class="info">
+                <p><strong>ID:</strong> <span id="pokemonId"></span></p>
+                <p><strong>Altura:</strong> <span id="pokemonAltura"></span> dm</p>
+                <p><strong>Peso:</strong> <span id="pokemonPeso"></span> hg</p>
+                <p><strong>Tipo(s):</strong> <span id="pokemonTipos"></span></p>
+                <p><strong>Habilidades:</strong> <span id="pokemonHabilidades"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

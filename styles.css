@@ -1,0 +1,109 @@
+/* Ronald Catún 19789 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.contenedor {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #e63946;
+    margin-bottom: 5px;
+}
+
+/* Buscador */
+.buscador {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+#inputPokemon {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#inputPokemon:focus {
+    outline: none;
+    border-color: #e63946;
+}
+
+#btnBuscar {
+    padding: 10px 18px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btnBuscar:hover {
+    background-color: #c1121f;
+}
+
+/* Tarjeta */
+.tarjeta {
+    background-color: #fff8f8;
+    border: 2px solid #e63946;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.tarjeta img {
+    width: 140px;
+    height: 140px;
+}
+
+.tarjeta h2 {
+    text-transform: capitalize;
+    color: #333;
+    margin: 5px 0 15px;
+    font-size: 24px;
+}
+
+.info {
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Cargando */
+.cargando {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #888;
+}
+
+/* Error */
+.error {
+    margin-top: 20px;
+    background-color: #ffe0e0;
+    border: 1px solid #e63946;
+    border-radius: 8px;
+    padding: 12px;
+    color: #c1121f;
+    font-size: 15px;
+}
+
+/* Clase para ocultar elementos */
+.oculto {
+    display: none;
+}
